@@ -1,0 +1,1 @@
+Here we will draft the plans for the rework, implementation details, diagrams and anything else that will be useful in designing the best replacement for the current structure.
